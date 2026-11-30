@@ -1,8 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
 :root{
     --color-fondo: #3b141c;
+    --color-fondo-claro: #f9f4f4;
     --color-acento: #f3961c;
     --color-texto: #ffffff;
+    --color-texto-negro: #000000;
     --color-texto-oscuro: #251316;
     --fuente-general: 'Courier New', Courier, monospace;
     --fuente-manuscrita: 'Kaushan Script', cursive;
@@ -140,4 +142,45 @@ body {
     max-height: 75vh;
     width: auto;
     height: auto;
+}
+
+/* About US */
+.about {
+    background-color: var(--color-fondo-claro);
+    color: var(--color-texto-negro);
+    padding: 100px 0;
+}
+
+.about-container{
+    display:flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.about-image img{
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.about-content{
+    flex: 1;
+    text-align: center;
+}
+
+.about-title{
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 1.8rem;
+}
+
+.about-description{
+    font-size: 1rem;
+    line-height: 2;
+    max-width: 650px;
+    margin: 0 auto;
 }
