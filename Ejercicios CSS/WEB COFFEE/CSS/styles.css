@@ -7,6 +7,7 @@
     --color-texto: #ffffff;
     --color-texto-negro: #000000;
     --color-texto-oscuro: #251316;
+    --color-borde: #cccccc;
     --fuente-general: 'Courier New', Courier, monospace;
     --fuente-manuscrita: 'Kaushan Script', cursive;
     --gap-galeria: 30px;
@@ -280,4 +281,116 @@ body {
 
 .gallery-item:hover img {
     transform: scale(1.08);
+}
+
+/* CONTACT US */
+.contact {
+    background-color: var(--color-fondo-claro);
+    color: var(--color-texto-negro);
+    padding: 80px 0;
+}
+
+.contact .section-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.contact-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 4rem;
+}
+
+.contact-info {
+    flex: 2;
+}
+
+.contact-address  {
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.contact-address p {
+    color: var(--color-texto-negro);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-address p:hover {
+    color: var(--color-acento);
+}
+
+.contact-form-wrapper {
+    flex: 3;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    background-color: var(--color-texto);
+    border: 1px solid var(--color-borde);
+    padding: 0.85rem 1rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--color-texto-negro);
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input {
+    height: 50px;
+}
+
+.contact-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--color-fondo);
+}
+
+.btn-submit {
+    align-self: flex-start;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: bold;
+    padding: 0.85rem 2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--color-acento);
+    color: var(--color-texto-oscuro);
 }
